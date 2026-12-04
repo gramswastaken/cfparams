@@ -1,0 +1,12 @@
+[workspace]
+authors = ["GrahamSpellman <graham.spellman99@gmail.com>"]
+channels = ['conda-forge']
+name = "cfparams"
+platforms = ['linux-64']
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = ">=3.15.2,<3.16"
+ase = ">=3.30.0,<4"
